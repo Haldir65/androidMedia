@@ -32,7 +32,7 @@ kotlinxSerializationJson = "1.13.0"
 retrofit = "3.0.0"
 retrofitKotlinxSerializationJson = "1.0.0"
 okhttp = "5.5.1"
-ksp = "2.3.14"
+ksp = "2.3.15"
 coil = "2.7.0"
 org-jetbrains-kotlin-jvm = "2.4.21"
 
