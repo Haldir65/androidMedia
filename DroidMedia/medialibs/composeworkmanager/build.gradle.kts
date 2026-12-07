@@ -13,6 +13,7 @@ val BUILD_TOOLS_VERSION:String by project
 android {
     namespace = "com.me.harris.composeworkmanager"
     compileSdk = COMPILE_SKD_VERSION.toInt()
+    compileSdkMinor = Integer.parseInt(libs.versions.compileSdkMinor.get())
     buildToolsVersion = BUILD_TOOLS_VERSION
 
     testOptions {

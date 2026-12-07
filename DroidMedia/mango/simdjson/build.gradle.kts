@@ -20,6 +20,7 @@ val enableCmake = "true".equals(SUPPORT_NATIVE_BUILD,true)
 android {
         namespace = "com.me.harris.simdjson"
         compileSdk = COMPILE_SKD_VERSION.toInt()
+        compileSdkMinor = Integer.parseInt(libs.versions.compileSdkMinor.get())
         ndkVersion = NDK_VERSION
 
         buildFeatures {

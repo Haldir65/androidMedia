@@ -20,6 +20,7 @@ val BUILD_TOOLS_VERSION:String by project
 android {
     namespace = "com.me.harris.pnglib"
     compileSdk = COMPILE_SKD_VERSION.toInt()
+    compileSdkMinor = Integer.parseInt(libs.versions.compileSdkMinor.get())
     buildToolsVersion = BUILD_TOOLS_VERSION
     ndkVersion = NDK_VERSION
 

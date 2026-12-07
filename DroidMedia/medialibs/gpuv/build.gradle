@@ -6,6 +6,7 @@ plugins {
 android {
     namespace 'com.daasuu.gpuv'
     compileSdkVersion = project.properties['COMPILE_SKD_VERSION'].toInteger()
+    compileSdkMinor = Integer.parseInt(libs.versions.compileSdkMinor.get())
     buildToolsVersion = project.properties['BUILD_TOOLS_VERSION']
     ndkVersion project.properties['NDK_VERSION']
 

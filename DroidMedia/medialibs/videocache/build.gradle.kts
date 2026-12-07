@@ -13,6 +13,7 @@ val NDK_VERSION:String by project
 android {
     namespace = "com.danikula.videocache"
     compileSdk = COMPILE_SKD_VERSION.toInt()
+    compileSdkMinor = Integer.parseInt(libs.versions.compileSdkMinor.get())
     buildToolsVersion = BUILD_TOOLS_VERSION
     ndkVersion = NDK_VERSION
     buildFeatures {

@@ -10,6 +10,7 @@ val COMPILE_SKD_VERSION:String by project
 android {
     namespace = "androidx.media3.decoder.vp9"
     compileSdk = COMPILE_SKD_VERSION.toInt()
+    compileSdkMinor = Integer.parseInt(libs.versions.compileSdkMinor.get())
 
 
     testOptions {
