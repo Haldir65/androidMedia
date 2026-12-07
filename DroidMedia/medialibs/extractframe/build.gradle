@@ -8,6 +8,7 @@ def enableCmake = "True".equalsIgnoreCase(property('SUPPORT_NATIVE_BUILD'))
 android {
     namespace 'com.me.harris.extractframe'
     compileSdkVersion = project.properties['COMPILE_SKD_VERSION'].toInteger()
+    compileSdkMinor = Integer.parseInt(libs.versions.compileSdkMinor.get())
     buildToolsVersion = project.properties['BUILD_TOOLS_VERSION']
     ndkVersion project.properties['NDK_VERSION']
 

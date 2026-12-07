@@ -7,6 +7,7 @@ android {
     namespace 'com.daasuu.epf'
     compileSdkVersion = project.properties['COMPILE_SKD_VERSION'].toInteger()
     buildToolsVersion = project.properties['BUILD_TOOLS_VERSION']
+    compileSdkMinor = Integer.parseInt(libs.versions.compileSdkMinor.get())
     ndkVersion project.properties['NDK_VERSION']
 
     defaultConfig {
