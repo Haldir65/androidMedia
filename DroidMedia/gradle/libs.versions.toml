@@ -63,7 +63,7 @@ camerax_version="1.7.0"
 room = "2.8.5"
 
 material3 = "1.4.0"
-mmkv = "2.4.3"
+mmkv = "2.5.0"
 kotlinxCollectionsImmutable = "0.5.2"
 material3Android = "1.4.0"
 # other versions
